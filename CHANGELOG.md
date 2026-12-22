@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,11 @@
 
 <details>
 
+-   [`85f7234`](https://github.com/stdlib-js/stdlib/commit/85f723487e6e4487f3ad5758e355e2397c2d9cc9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/negative-binomial/mean` [(#17734)](https://github.com/stdlib-js/stdlib/pull/17734) _(by Debojit Dey)_
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`6e85ea9`](https://github.com/stdlib-js/stdlib/commit/6e85ea9c05a23999cdb30fd70532f04a633edf26) - **docs:** fix README equations in `stats/base/dists/negative-binomial` [(#16226)](https://github.com/stdlib-js/stdlib/pull/16226) _(by Prashant Kumar Yadav, Philipp Burckhardt, Claude Opus 5.5)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
 -   [`0cd5a91`](https://github.com/stdlib-js/stdlib/commit/0cd5a91823f96d5f6599731354414806b542ab01) - **chore:** update keywords [(#12830)](https://github.com/stdlib-js/stdlib/pull/12830) _(by Philipp Burckhardt)_
 -   [`f59b324`](https://github.com/stdlib-js/stdlib/commit/f59b324c3c652580e17c4c4baae8168faab8af8c) - **docs:** fix typos and copy-paste errors in `stats` TypeScript declarations [(#12482)](https://github.com/stdlib-js/stdlib/pull/12482) _(by Philipp Burckhardt, Athan Reines)_
@@ -29,10 +34,13 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Claude Opus 5.5
+-   Debojit Dey
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   Vishal Gaikwad
 
 </section>

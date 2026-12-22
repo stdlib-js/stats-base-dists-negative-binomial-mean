@@ -41,14 +41,14 @@ limitations under the License.
 
 The [mean][expected-value] for a [negative binomial][negative-binomial-distribution] random variable is
 
-<!-- <equation class="equation" label="eq:negative_binomial_mean" align="center" raw="\mathbb{E} \left[ X \right] = \frac{pr}{1-p}" alt="Mean for a negative binomial distribution."> -->
+<!-- <equation class="equation" label="eq:negative_binomial_mean" align="center" raw="\mathbb{E} \left[ X \right] = \frac{r(1-p)}{p}" alt="Mean for a negative binomial distribution."> -->
 
 ```math
-\mathbb{E} \left[ X \right] = \frac{pr}{1-p}
+\mathbb{E} \left[ X \right] = \frac{r(1-p)}{p}
 ```
 
-<!-- <div class="equation" align="center" data-raw-text="\mathbb{E} \left[ X \right] = \frac{pr}{1-p}" data-equation="eq:negative_binomial_mean">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@51534079fef45e990850102147e8945fb023d1d0/lib/node_modules/@stdlib/stats/base/dists/negative-binomial/mean/docs/img/equation_negative_binomial_mean.svg" alt="Mean for a negative binomial distribution.">
+<!-- <div class="equation" align="center" data-raw-text="\mathbb{E} \left[ X \right] = \frac{r(1-p)}{p}" data-equation="eq:negative_binomial_mean">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@9c3df39b538b735a156713bf842b66e30c9fc353/lib/node_modules/@stdlib/stats/base/dists/negative-binomial/mean/docs/img/equation_negative_binomial_mean.svg" alt="Mean for a negative binomial distribution.">
     <br>
 </div> -->
 
@@ -289,6 +289,11 @@ For more information on the project, filing bug reports and feature requests, an
 
 ---
 
+## License
+
+See [LICENSE][stdlib-license].
+
+
 ## Copyright
 
 Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
@@ -334,6 +339,8 @@ Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
 [esm-url]: https://github.com/stdlib-js/stats-base-dists-negative-binomial-mean/tree/esm
 [esm-readme]: https://github.com/stdlib-js/stats-base-dists-negative-binomial-mean/blob/esm/README.md
 [branches-url]: https://github.com/stdlib-js/stats-base-dists-negative-binomial-mean/blob/main/branches.md
+
+[stdlib-license]: https://raw.githubusercontent.com/stdlib-js/stats-base-dists-negative-binomial-mean/main/LICENSE
 
 [negative-binomial-distribution]: https://en.wikipedia.org/wiki/Negative_binomial_distribution
 
